@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "siteName": "SSDN Creations",
+    "homeTitle": "SSDN Creations · Money Garlands & Hampers, {city}",
+    "homeDescription": "Handmade, custom money garlands, dry fruit garlands, bouquets, luxury hampers and trousseau packing in {city}, {district}. Custom orders on WhatsApp.",
+    "galleryTitle": "Money Garland Designs & Rates · SSDN Creations",
+    "galleryDescription": "Handmade money garland designs with making charges from {price}, plus shagun coconuts and trousseau packing. Custom orders in {city}, {district}.",
+    "aboutTitle": "About Us · SSDN Creations, {city}",
+    "aboutDescription": "SSDN Creations is a handmade gifting brand in {city}, {district}, making customized money garlands, luxury hampers and trousseau packing.",
+    "notFoundTitle": "Page not found · SSDN Creations",
+    "notFoundDescription": "This page could not be found. Browse our handmade money garlands, hampers and trousseau packing.",
+    "galleryOgAlt": "Handmade money garland designs by SSDN Creations",
+    "aboutOgAlt": "A handmade money garland of green currency-note rosettes by SSDN Creations",
+    "homeOgAlt": "A handmade money garland of pink currency-note rosettes by SSDN Creations"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "home": "SSDN Creations, home",
+    "mainNav": "Main",
+    "footerNav": "Footer",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "language": "Language",
+    "whatsapp": "Chat with us on WhatsApp",
+    "instagram": "SSDN Creations on Instagram",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "openPhoto": "Open larger photo: {alt}",
+    "photoCount": "Photo {n} of {total}",
+    "opensNewTab": "(opens in a new tab)",
+    "dialog": "Photo viewer"
+  },
+  "nav": {
+    "collections": "Collections",
+    "process": "Custom orders",
+    "occasions": "Occasions",
+    "gallery": "Gallery",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "about": "About",
+    "home": "Home"
+  },
+  "cta": {
+    "whatsapp": "Order on WhatsApp",
+    "whatsappShort": "WhatsApp",
+    "collections": "View collections",
+    "enquire": "Enquire",
+    "instagramDm": "Message on Instagram",
+    "viewGallery": "View the full gallery",
+    "backHome": "Back to home",
+    "enquireDesign": "Enquire about Design {n}",
+    "chat": "Chat on WhatsApp"
+  },
+  "tagline": {
+    "handmade": "Handmade",
+    "customized": "Customized",
+    "unique": "Unique",
+    "luxury": "Luxury Hampers & Trousseau Packing",
+    "trousseau": "Trousseau Packing & Dry Fruit Garlands",
+    "packing": "Unique Packing – Customize Your Own Order"
+  },
+  "hero": {
+    "title": "Luxury Hampers & Trousseau Packing",
+    "subtitle": "Money garlands, dry fruit garlands, bouquets and trousseau packing, made by hand and designed around your occasion.",
+    "imageAlt": "A handmade money garland of pink currency-note rosettes with deep red roses, teal note stars and a lilac medallion"
+  },
+  "collections": {
+    "eyebrow": "Collections",
+    "title": "Five ways to give, each one made to order",
+    "intro": "Choose a starting point and we will shape it around your colours, budget and occasion.",
+    "photoSoon": "Photograph to follow",
+    "items": {
+      "moneyGarland": {
+        "name": "Money Garlands",
+        "description": "Currency notes folded into rosettes, fans and stars, for weddings, birthdays, graduations and family functions. You choose the notes, the colours and the amount.",
+        "alt": "Money garland of ₹50 notes folded in a zigzag beside a strand of multicoloured roses on a gold ribbon"
+      },
+      "dryFruitGarland": {
+        "name": "Dry Fruit Garlands",
+        "description": "Dry fruits strung by hand into a garland: a gracious welcome for guests and elders, and a gift that is meant to be shared.",
+        "alt": "Photograph of a dry fruit garland to follow",
+        "price": "[PRICE FROM ₹___]"
+      },
+      "bouquet": {
+        "name": "Bouquets",
+        "description": "Bouquets made to your brief, in the colours and style of the occasion, wrapped and finished by hand.",
+        "alt": "Photograph of a bouquet to follow",
+        "price": "[PRICE FROM ₹___]"
+      },
+      "hamper": {
+        "name": "Luxury Gift Hampers",
+        "description": "Hampers curated around the person receiving them and the budget you have in mind, presented in considered, unique packing.",
+        "alt": "Photograph of a luxury gift hamper to follow",
+        "price": "[PRICE FROM ₹___]"
+      },
+      "trousseau": {
+        "name": "Trousseau Packing",
+        "description": "Shagun coconuts, bridal trays and gift packing for the wedding trousseau, finished to match the family's colours and theme.",
+        "alt": "A shagun coconut wrapped in red net with a pearl swastik motif, a peacock feather and small flowers",
+        "price": "[PRICE FROM ₹___]"
+      }
+    },
+    "fromPrice": "Making charge from {price}"
+  },
+  "process": {
+    "eyebrow": "Custom orders",
+    "title": "Unique Packing – Customize Your Own Order",
+    "intro": "Every piece starts as a conversation. Here is how an order comes together.",
+    "steps": {
+      "1": {
+        "title": "Share your occasion & budget",
+        "text": "Message us on WhatsApp with the occasion, the date, your budget and any colours or ideas you have in mind."
+      },
+      "2": {
+        "title": "We design",
+        "text": "We plan a design around your brief and share the details with you."
+      },
+      "3": {
+        "title": "You approve",
+        "text": "Ask for any changes you like. We begin making it only once you are happy."
+      },
+      "4": {
+        "title": "Delivered or picked up",
+        "text": "Your order is finished by hand and delivered, or kept ready for pickup, in time for the occasion."
+      }
+    }
+  },
+  "occasions": {
+    "eyebrow": "Occasions",
+    "title": "For the days worth marking",
+    "items": {
+      "weddings": {
+        "name": "Weddings",
+        "text": "Money garlands for the groom, trousseau packing and gifts for the families."
+      },
+      "engagement": {
+        "name": "Engagement",
+        "text": "Shagun coconuts, gift trays and hampers for the ceremony."
+      },
+      "shagun": {
+        "name": "Shagun",
+        "text": "Blessings presented beautifully, in a garland or a packed coconut."
+      },
+      "birthdays": {
+        "name": "Birthdays",
+        "text": "A money garland or a bouquet made in their favourite colours."
+      },
+      "graduation": {
+        "name": "Graduation",
+        "text": "A garland to wear for the photographs and to remember the day by."
+      },
+      "festivals": {
+        "name": "Festivals",
+        "text": "Dry fruit garlands and hampers to give through the festive season."
+      },
+      "corporate": {
+        "name": "Corporate gifting",
+        "text": "Hampers for clients and teams, made to your quantity and budget."
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Recent work",
+    "intro": "A selection of past orders. Every piece is made to order, so yours will be designed just for you.",
+    "pageTitle": "Gallery",
+    "pageIntro": "Money garlands, shagun coconuts and trousseau packing from recent orders. Tap any photo to see it larger.",
+    "altFallback": "Handmade creation by SSDN Creations",
+    "alt": {
+      "money-garland-pastel-rosettes": "Money garland of pink currency-note rosettes with deep red roses, two teal note stars and a lilac medallion with tassels",
+      "shagun-coconuts": "A pair of shagun coconuts wrapped in red net, decorated with pearl swastik motifs, peacock feathers and small flowers",
+      "money-garland-rose-ribbon": "Money garland of ₹50 notes folded in a zigzag beside a strand of multicoloured roses on a gold ribbon",
+      "money-garland-green-rosettes": "Money garland of green currency-note rosettes with red rose centres, hung on a pearl chain",
+      "money-garland-fan-medallion": "Money garland of ₹100 notes with fan rosettes and a large star medallion of teal and lilac notes",
+      "money-garland-sunburst": "Wide money garland with sunburst medallions of yellow, teal and lilac notes, with ₹100 notes along the top",
+      "money-garland-initials": "Personalised money garland with the initials D A, ₹20 notes, folded note flowers and a small devotional picture",
+      "money-garland-orange-notes": "Money garland of ₹200 notes with folded note rosettes, gold tinsel and a small devotional picture at the centre",
+      "money-garland-chocolate": "Money garland of ₹5 notes with fan rosettes, finished with chocolates and a red ribbon bow",
+      "money-garland-star-medallion": "Money garland of ₹50 notes with a lilac star medallion made of ₹100 notes and bands of gold tinsel",
+      "money-garland-classic": "Money garland of ₹50 notes with a gold tinsel centre, a lilac note rosette and a red ribbon bow",
+      "money-garland-lime-notes": "Money garland of ₹20 notes with large fan rosettes, gold tinsel and a starburst base",
+      "money-garland-roses-dark": "Money garland of ₹10 notes with red and pink roses and a teal note medallion"
+    },
+    "design": "Design {n}",
+    "designPrice": "Design {n} · {price}",
+    "priceNote": "Prices shown are making charges only. The currency notes are given by you, in whatever amount you want in the garland.",
+    "makingShort": "Making charge · notes provided by you"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
+    "items": {
+      "customization": {
+        "q": "Can I customize my order?",
+        "a": "Yes. Everything is made to order, so you can choose the colours, the style, and details such as names or initials. [ADD ANYTHING YOU CANNOT CUSTOMIZE]"
+      },
+      "leadTime": {
+        "q": "How far in advance should I order?",
+        "a": "Please message us at least [LEAD TIME] before your occasion. [ADD ANY NOTE ON RUSH ORDERS]"
+      },
+      "budget": {
+        "q": "What is the budget range?",
+        "a": "Making charges for money garlands start from {price} (the notes are provided by you); see each design's rate in the gallery. [PRICES FOR HAMPERS, BOUQUETS, DRY FRUIT GARLANDS AND TROUSSEAU PACKING]"
+      },
+      "delivery": {
+        "q": "Where do you deliver?",
+        "a": "We currently take orders in {city} only, with delivery or pickup within the city."
+      },
+      "money": {
+        "q": "How is the money in a money garland provided?",
+        "a": "You give us the notes. You decide the amount and the denominations, and we fold and arrange them into the design. Our price is the making charge only; the notes are not included in it."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us about your occasion",
+    "intro": "Send us a message with your date and what you have in mind. We take orders on WhatsApp and Instagram.",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "location": "Location",
+    "timings": "Timings"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "madeBy": "Handmade gifting, customized to order."
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Our story",
+    "lead": "SSDN Creations makes handmade money garlands, dry fruit garlands, bouquets, luxury hampers and trousseau packing, each one customized to order.",
+    "story1": "[BRAND STORY: who started SSDN Creations and why.]",
+    "story2": "[WHAT THE NAME MEANS, AND WHAT MAKES YOUR WORK DIFFERENT.]",
+    "valuesTitle": "What we stand by",
+    "values": {
+      "handmade": "Every fold, knot and ribbon is done by hand.",
+      "customized": "Colours, size and details are planned around your occasion.",
+      "unique": "No two orders are the same, because no two occasions are."
+    }
+  },
+  "whatsapp": {
+    "general": "Hello SSDN Creations! I would like to place a custom order.\nOccasion:\nDate:\nBudget:",
+    "product": "Hello SSDN Creations! I'm interested in your {product}. Could you share designs and prices?\nOccasion:\nDate:\nBudget:",
+    "design": "Hello SSDN Creations! I'm interested in money garland Design {n} (making charge {price}). Could you share the details?\nOccasion:\nDate:\nAmount in notes:"
+  },
+  "announce": {
+    "custom": "Custom orders accepted",
+    "serving": "Currently serving {city} only"
+  },
+  "error": {
+    "eyebrow": "404",
+    "title": "This page could not be found",
+    "text": "The link may be old or mistyped. Everything we make is on the home page and in the gallery."
+  }
+}

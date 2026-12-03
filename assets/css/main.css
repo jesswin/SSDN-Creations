@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Per-locale type ────────────────────────────────────────────────────────
+   Each locale names only its own families, so the browser downloads only
+   those font files. Devanagari and Gujarati have tall matras and descenders,
+   so they get more generous line-heights and no letter-spacing (tracking
+   breaks the joined letters). */
+:root {
+  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --lh-body: 1.65;
+  --lh-display: 1.04;
+  --lh-title: 1.12;
+  --track-label: 0.2em;
+  --label-transform: uppercase;
+  --label-size: 0.75rem;
+  --display-weight: 400;
+}
+html[lang^='hi'] {
+  --font-display: 'Tiro Devanagari Hindi', 'Kohinoor Devanagari', serif;
+  --font-body: 'Mukta', 'Kohinoor Devanagari', system-ui, sans-serif;
+  --lh-body: 1.85;
+  --lh-display: 1.32;
+  --lh-title: 1.4;
+  --track-label: 0.02em;
+  --label-transform: none;
+  --label-size: 0.875rem;
+  --display-weight: 400;
+}
+html[lang^='gu'] {
+  --font-display: 'Noto Serif Gujarati', 'Gujarati Sangam MN', serif;
+  --font-body: 'Hind Vadodara', 'Gujarati Sangam MN', system-ui, sans-serif;
+  --lh-body: 1.85;
+  --lh-display: 1.3;
+  --lh-title: 1.38;
+  --track-label: 0.02em;
+  --label-transform: none;
+  --label-size: 0.875rem;
+  --display-weight: 400;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-ivory text-ink antialiased;
+    font-family: var(--font-body);
+    line-height: var(--lh-body);
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    line-height: var(--lh-title);
+  }
+  :focus-visible {
+    outline: 2px solid #141210;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .on-ink :focus-visible {
+    outline-color: #FAF7F2;
+  }
+  /* Cormorant defaults to old-style figures ("01" reads as "OI"); use lining figures */
+  h1, h2, h3, .display, .font-display {
+    font-variant-numeric: lining-nums;
+  }
+  ::selection {
+    background: #E9DCC4;
+  }
+}
+
+@layer components {
+  .page-x {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-12;
+  }
+
+  /* Small letter-spaced label. In Hindi/Gujarati it is neither uppercased nor tracked. */
+  .label {
+    font-family: var(--font-body);
+    font-size: var(--label-size);
+    letter-spacing: var(--track-label);
+    text-transform: var(--label-transform);
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .display {
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    line-height: var(--lh-display);
+    letter-spacing: -0.01em;
+  }
+  html[lang^='hi'] .display,
+  html[lang^='gu'] .display {
+    letter-spacing: 0;
+  }
+
+  /* The signature shape: a full semicircular top on any width */
+  .arch {
+    border-radius: 9999px 9999px 0 0;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* A very light, uniform warm grade: it calms the bright greens and reds
+     of the grass and mat backgrounds without changing product colours. */
+  .photo-grade {
+    filter: saturate(0.9) sepia(0.05) contrast(1.02);
+  }
+
+  .hairline {
+    @apply border-line;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2.5 px-6 text-center transition-colors duration-300 ease-soft;
+    font-family: var(--font-body);
+    font-size: var(--label-size);
+    letter-spacing: var(--track-label);
+    text-transform: var(--label-transform);
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .btn-primary {
+    @apply btn bg-ink text-ivory hover:bg-[#2d2925];
+  }
+  .btn-outline {
+    @apply btn border border-ink text-ink hover:bg-ink hover:text-ivory;
+  }
+  .btn-light {
+    @apply btn bg-ivory text-ink hover:bg-sand;
+  }
+  .btn-outline-light {
+    @apply btn border border-ivory/70 text-ivory hover:bg-ivory hover:text-ink;
+  }
+
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 100% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    padding-bottom: 2px;
+    transition: background-size 0.35s cubic-bezier(.22,.61,.36,1);
+  }
+  .link-underline:hover {
+    background-size: 0% 1px;
+    background-position: 100% 100%;
+  }
+}
+
+/* ── Scroll reveal (only applied once JS runs; off for reduced motion) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.9s cubic-bezier(.22,.61,.36,1), transform 0.9s cubic-bezier(.22,.61,.36,1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
