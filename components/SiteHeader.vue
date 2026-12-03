@@ -9,6 +9,9 @@ const stackedWordmark = business.wordmark.replace(/ (?=\S+$)/, '\n')
 const open = useState('menuOpen', () => false)
 const toggle = ref<HTMLButtonElement>()
 const panel = ref<HTMLElement>()
+const headerEl = ref<HTMLElement>()
+// The panel starts where the header ends (the announcement strip may sit above it)
+const panelTop = ref<number>()
 
 const links = computed(() => [
   { label: t('nav.collections'), to: { path: localePath('/'), hash: '#collections' } },
@@ -29,6 +32,7 @@ watch(open, async (isOpen) => {
   if (!import.meta.client) return
   document.documentElement.style.overflow = isOpen ? 'hidden' : ''
   if (isOpen) {
+    panelTop.value = headerEl.value?.getBoundingClientRect().bottom
     await nextTick()
     panel.value?.querySelector<HTMLElement>('a')?.focus()
   }
@@ -62,7 +66,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
     <span class="sr-only">{{ t('a11y.opensNewTab') }}</span>
   </a>
   </aside>
-  <header class="sticky top-0 z-40 border-b border-line bg-ivory/95 backdrop-blur-sm">
+  <header ref="headerEl" class="sticky top-0 z-40 border-b border-line bg-ivory">
     <div class="page-x flex h-16 items-center justify-between gap-2 lg:h-20 xl:gap-8">
       <NuxtLink :to="localePath('/')" class="flex min-h-[44px] shrink-0 items-center whitespace-nowrap" :aria-label="t('a11y.home')">
         <!-- Stacked on small phones, one line from sm up -->
@@ -119,6 +123,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
         id="mobile-menu"
         ref="panel"
         class="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-ivory lg:top-20 xl:hidden"
+        :style="panelTop !== undefined ? { top: `${panelTop}px` } : undefined"
       >
         <nav :aria-label="t('a11y.mainNav')" class="page-x flex min-h-full flex-col justify-between py-8">
           <ul class="divide-y divide-line border-y border-line">
